@@ -1,9 +1,10 @@
 # PHIẾU NỘP BÀI – HACKATHON 01 (150 PHÚT)
 
 - **Mã đề:** 01
-- **Họ và tên:** (người nộp bổ sung)
-- **Lớp:** (người nộp bổ sung)
-- **Link repository GitHub:** Chưa cấu hình remote Git; người nộp cần bổ sung URL repository sau khi tạo.
+- **Họ và tên:** Lê Xuân Ánh
+- **Lớp:** CNTT1
+- **Link repository GitHub:** https://github.com/LeeAnhs06/SS09-MiniPrj
+- **Lưu ý:** Tên repository hiện tại `SS09-MiniPrj` chưa theo cú pháp đề yêu cầu `CNTT1_AIDD_Hackathon01`; người nộp đã chọn giữ repository hiện tại.
 - **Hệ điều hành:** Windows
 - **Phiên bản Java, Gradle, Node:** Java 17.0.18; Gradle CLI chưa có trong PATH; Node 22.19.0; npm 11.19.0.
 
@@ -176,4 +177,4 @@ git diff --stat trước commit: chỉ submission.md thay đổi
 git status --short sau commit bằng chứng cuối: sạch
 ```
 
-`pawcare-clinic/.env`, `pawcare-clinic/backend/build/`, `pawcare-clinic/backend/.gradle/`, `pawcare-clinic/frontend/node_modules/` và `pawcare-clinic/frontend/dist/` không được đưa vào Git. Không có Git remote trong bản làm việc nên chưa push lên GitHub. Họ tên, lớp và URL GitHub cần người nộp bổ sung.
+`pawcare-clinic/.env`, `pawcare-clinic/backend/build/`, `pawcare-clinic/backend/.gradle/`, `pawcare-clinic/frontend/node_modules/` và `pawcare-clinic/frontend/dist/` không được đưa vào Git. URL GitHub trong phiếu do người nộp cung cấp; bản làm việc này chưa cấu hình remote hoặc push các commit lên GitHub.
